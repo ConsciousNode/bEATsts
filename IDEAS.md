@@ -163,3 +163,18 @@ Kham's final names. Working names were Monte Carlo Cristo → Monte Royale.
   - It no longer transforms.
   - Its damage is always the mean, so it's converged.
   - Has cheese.
+
+---
+
+## Eager-to-cook lines: consent made visible (Kham + Ed, 2026-11-27, 11:30 p.m.)
+"Cooking with love" is meant to cost the **player** something: the bEATst they raised and the time they spent with it. The bEATsts don't experience it as a loss. They all enjoy being food, and getting to try being *new* food is exciting (Kham). This keeps the world wholesome and is consistent with SnacKing's transformation and TastySnake being "completely at peace with this."
+
+**Make that consent visible:** before a bEATst goes into the pot, it gets one line showing its excitement, in its own personality. One string per species, stored next to the dex flavour text, so the GBA port is trivial. A player who cooks often will start to know each bEATst by how it walks to the pot.
+
+Starter lines (Ed's drafts, edit freely):
+- **Lildeb:** *"Lildeb wiggles eagerly toward the pot, frosting first!"*
+- **Booch:** *"Booch fizzes with anticipation. It has always wanted to see what it could become."*
+- **Combooch:** *"Combooch bubbles happily. It's been fermenting on this idea for a while."*
+- **Montecarlisto:** *"Montecarlisto rolls a form one last time. It comes up: Excited."* (It's always Excited. Variance zero, for this one.)
+- **Montecaroyale:** *"Montecaroyale steps forward calmly. On average, this was always going to happen."*
+- **TastySnake:** *"TastySnake nods. It has been a snack before. It knows the way."*
