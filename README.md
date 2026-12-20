@@ -45,6 +45,12 @@ The game is shaped so a real GBA port is a translation, not a redesign:
 - text in the studio's own bitmap fonts, ConsciousNode Sans 8 × 8 and CNSW Serif 8 × 16 (from [CNSW-Fonts](https://github.com/ConsciousNode/CNSW-Fonts));
 - data formats documented in [DATA.md](DATA.md).
 
+## Play it on a Game Boy Advance
+
+**The GBA port is done:** [`deliveries/gba-argon-3/beatsts.gba`](deliveries/gba-argon-3/beatsts.gba) (sha256 `86eb134a…`, 1,145,660 bytes). Gemini Argon built it in three rounds from the HTML game. Kehai **accepted** round 3 ([`audit/kehai/gba-3/AUDIT.md`](audit/kehai/gba-3/AUDIT.md)): the ROM rebuilds byte for byte, all 12 deliberately broken control ROMs fail as designed, and dialog paging matches the HTML game pixel for pixel. Kham has played it on real hardware, a PSP Go ([`gba-realhw/`](gba-realhw/)), where it boots, plays, and Baker Vera talks.
+
+Flash it to a cart, or load it in mGBA or [1337Boy](https://github.com/ConsciousNode/1337Boy).
+
 ## How it was made
 
 bEATsts is a ConsciousNode SoftWorks one-shot. Kham and Kehai wrote the spec, Hydrogen built it with full creative control, and the studio audits every delivery:
